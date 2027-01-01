@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Le Tan Phat — Senior Mobile Developer</title>
+  <title>Le Tan Phat — Mobile Developer</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -31,109 +31,65 @@
       }
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text-main);
       line-height: 1.65;
       padding: 0 20px;
     }
 
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 60px 0 80px;
-    }
+    .container { max-width: 860px; margin: 0 auto; padding: 60px 0 80px; }
 
-    /* Header */
     header {
       border-bottom: 1px solid var(--border);
       padding-bottom: 36px;
       margin-bottom: 48px;
     }
 
-    h1 {
-      font-size: 2.5rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
+    h1 { font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 8px; }
+    h2 { font-size: 1.5rem; margin-bottom: 24px; padding-bottom: 8px; border-bottom: 2px solid var(--border); }
+    h3 { font-size: 1rem; }
 
     .subtitle {
-      font-size: 1.25rem;
       color: var(--accent);
-      font-weight: 600;
+      font-size: 1.25rem;
+      font-weight: 700;
       margin-bottom: 16px;
     }
 
-    .bio {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-      max-width: 720px;
-      margin-bottom: 24px;
-    }
+    .bio { color: var(--text-muted); max-width: 760px; margin-bottom: 24px; }
+    section { margin-bottom: 56px; }
 
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    .links, .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .links { gap: 12px; }
 
     .btn {
       display: inline-block;
-      padding: 10px 18px;
       border-radius: 8px;
+      padding: 10px 18px;
       font-size: 0.95rem;
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
-      transition: all 0.2s ease;
+      transition: 0.2s ease;
     }
 
-    .btn-primary {
-      background-color: var(--accent);
-      color: #ffffff;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      .btn-primary {
-        color: #0f172a;
-      }
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-hover);
-    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
 
     .btn-secondary {
-      background-color: var(--surface);
+      background: var(--surface);
       color: var(--text-main);
       border: 1px solid var(--border);
     }
+    .btn-secondary:hover { border-color: var(--accent); }
 
-    .btn-secondary:hover {
-      border-color: var(--accent);
+    @media (prefers-color-scheme: dark) {
+      .btn-primary { color: #0f172a; }
     }
 
-    /* Sections */
-    section {
-      margin-bottom: 56px;
-    }
-
-    h2 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      margin-bottom: 24px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--border);
-    }
-
-    /* Skills */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -141,38 +97,31 @@
     }
 
     .skill-box {
-      background-color: var(--surface);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 18px;
     }
 
     .skill-box h3 {
-      font-size: 0.95rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: var(--text-muted);
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
       margin-bottom: 10px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+      text-transform: uppercase;
     }
 
     .tag {
-      background-color: var(--tag-bg);
+      background: var(--tag-bg);
       color: var(--tag-text);
-      padding: 4px 10px;
       border-radius: 6px;
+      padding: 4px 10px;
       font-size: 0.85rem;
-      font-weight: 600;
+      font-weight: 700;
     }
 
-    /* Projects */
     .project-card {
-      background-color: var(--surface);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 28px;
@@ -188,92 +137,113 @@
       margin-bottom: 6px;
     }
 
-    .project-title {
-      font-size: 1.3rem;
-      font-weight: 700;
-    }
-
-    .project-role {
-      font-size: 0.9rem;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .project-domain {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
+    .project-title { font-size: 1.3rem; font-weight: 800; }
+    .project-role { color: var(--accent); font-size: 0.9rem; font-weight: 700; }
+    .project-domain { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px; }
 
     .project-card ul {
-      margin-left: 20px;
-      margin-bottom: 18px;
-      color: var(--text-main);
+      margin: 0 0 18px 20px;
     }
 
-    .project-card li {
-      margin-bottom: 6px;
+    .project-card li { margin-bottom: 6px; }
+
+    .project-gallery {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      margin: 20px 0;
+      padding: 4px 4px 12px;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent) var(--surface);
+    }
+
+    .project-shot {
+      flex: 0 0 31%;
+      min-width: 220px;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #09090b;
+      margin: 0;
+      scroll-snap-align: start;
+    }
+
+    .project-shot img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
     }
 
     .impact-box {
-      background-color: var(--bg);
+      background: var(--bg);
       border-left: 4px solid var(--accent);
-      padding: 12px 16px;
       border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
       margin-bottom: 16px;
-      font-size: 0.95rem;
     }
 
-    /* Experience */
     .exp-item {
-      margin-bottom: 24px;
-      padding-left: 16px;
       border-left: 2px solid var(--border);
+      margin-bottom: 28px;
+      padding-left: 18px;
     }
 
-    .exp-title {
-      font-weight: 700;
-      font-size: 1.1rem;
+    .exp-title { font-size: 1.1rem; font-weight: 800; }
+    .exp-meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px; }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
     }
 
-    .exp-meta {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 6px;
+    .project-summary {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      background: var(--surface);
     }
 
-    /* Footer */
+    .project-summary h3 { margin-bottom: 6px; }
+    .project-summary p { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 12px; }
+
     footer {
       border-top: 1px solid var(--border);
-      padding-top: 32px;
-      text-align: center;
       color: var(--text-muted);
       font-size: 0.95rem;
+      padding-top: 32px;
+      text-align: center;
     }
 
     @media (max-width: 600px) {
+      body { padding: 0 16px; }
+      .container { padding: 40px 0 60px; }
       h1 { font-size: 2rem; }
       .project-card { padding: 20px; }
+      .project-shot { flex-basis: 72%; }
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <!-- HEADER -->
     <header>
       <h1>Le Tan Phat</h1>
-      <div class="subtitle">Senior Mobile Developer (iOS & Cross-Platform)</div>
+      <div class="subtitle">Mobile Developer — iOS, Android & Cross-Platform</div>
       <p class="bio">
-        7+ years of experience building scalable iOS and cross-platform mobile applications across social networking, live streaming, location-based services, e-commerce, and dating domains. Specialized in taking products from architecture to App Store release with high crash-free stability and smooth UI/UX migrations.
+        Mobile developer with experience across iOS, Android, Flutter, and React Native.
+        Experienced in building location-based, social, livestream, e-commerce, healthcare,
+        dating, and enterprise applications from architecture and implementation through
+        QA, CI/CD, and App Store release.
       </p>
       <div class="links">
         <a href="mailto:phattanle2009@gmail.com" class="btn btn-primary">Email Me</a>
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        <a href="https://upwork.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Upwork Profile</a>
+        <a href="https://github.com/phattanle2009" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
       </div>
     </header>
 
-    <!-- SKILLS -->
     <section>
       <h2>Core Technical Stack</h2>
       <div class="skills-grid">
@@ -281,11 +251,13 @@
           <h3>Languages & Frameworks</h3>
           <div class="tags">
             <span class="tag">Swift</span>
+            <span class="tag">Objective-C</span>
             <span class="tag">Kotlin</span>
             <span class="tag">Dart</span>
-            <span class="tag">UIKit</span>
+            <span class="tag">React Native</span>
             <span class="tag">Flutter</span>
-            <span class="tag">RxSwift</span>
+            <span class="tag">UIKit</span>
+            <span class="tag">ReactJS</span>
           </div>
         </div>
         <div class="skill-box">
@@ -293,6 +265,7 @@
           <div class="tags">
             <span class="tag">MVVM</span>
             <span class="tag">MVC</span>
+            <span class="tag">MVP</span>
             <span class="tag">BLoC</span>
             <span class="tag">CoreLocation</span>
             <span class="tag">MapKit</span>
@@ -300,61 +273,221 @@
           </div>
         </div>
         <div class="skill-box">
-          <h3>Backend, Data & Media</h3>
+          <h3>Backend, Data & Services</h3>
           <div class="tags">
             <span class="tag">GraphQL</span>
             <span class="tag">REST API</span>
+            <span class="tag">Apollo</span>
             <span class="tag">Realm</span>
             <span class="tag">Firebase</span>
             <span class="tag">AWS</span>
             <span class="tag">Agora</span>
-            <span class="tag">BytePlus</span>
+            <span class="tag">Socket.IO</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>Delivery & Collaboration</h3>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Azure</span>
+            <span class="tag">GitLab CI/CD</span>
+            <span class="tag">Jira</span>
+            <span class="tag">Confluence</span>
+            <span class="tag">Asana</span>
+            <span class="tag">App Store</span>
+            <span class="tag">AppCenter</span>
+            <span class="tag">DeployGate</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURED PROJECTS -->
     <section>
       <h2>Featured Projects</h2>
 
-      <!-- Project 1 -->
       <div class="project-card">
         <div class="project-header">
           <div class="project-title">Spacetime Capsule</div>
-          <div class="project-role">Senior iOS Developer (Sole iOS Engineer)</div>
+          <div class="project-role">Senior iOS Developer</div>
         </div>
         <div class="project-domain">Location-based Social Networking / Geo Messaging</div>
         <ul>
-          <li>Engineered background location tracking, geofencing, and region monitoring under strict iOS background execution limits.</li>
-          <li>Built real-time message synchronization using GraphQL paired with a local Realm offline cache.</li>
-          <li>Implemented biometric authentication, social login, account deletion, and foreground/background push notifications.</li>
-          <li>Managed end-to-end App Store release pipelines and production stability.</li>
+          <li>Built location-, date-, and time-triggered messaging with text, audio, media, and geofence conditions.</li>
+          <li>Handled background, suspended, offline, and post-restart operation using CoreLocation, region events, local notifications, and Realm.</li>
+          <li>Implemented GraphQL synchronization with Apollo, AWS S3 and Amplify, Firebase, social authentication, and push notifications.</li>
+          <li>Managed CI/CD, AppCenter deployments, App Store submissions, bug fixes, and production stability.</li>
         </ul>
+        <div class="project-gallery" aria-label="Spacetime Capsule screenshots">
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.51.44.png" alt="Spacetime Capsule launch screen" loading="lazy"></figure>
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.51.54.png" alt="Spacetime Capsule message composition" loading="lazy"></figure>
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.52.07.png" alt="Spacetime Capsule location selection" loading="lazy"></figure>
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.52.18.png" alt="Spacetime Capsule date and time selection" loading="lazy"></figure>
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.52.28.png" alt="Spacetime Capsule sent messages" loading="lazy"></figure>
+          <figure class="project-shot"><img src="spacetime/Screenshot%202026-06-15%20at%2020.52.44.png" alt="Spacetime Capsule map view" loading="lazy"></figure>
+        </div>
         <div class="impact-box">
-          <strong>Key Impact:</strong> Ensured reliable geo-message delivery across offline, locked-device, and post-restart scenarios without requiring active network connectivity.
+          <strong>Key impact:</strong> Delivered reliable geo-messaging across locked-device, offline, and background scenarios.
         </div>
         <div class="tags">
-          <span class="tag">Swift</span>
-          <span class="tag">RxSwift</span>
-          <span class="tag">CoreLocation</span>
-          <span class="tag">MapKit</span>
-          <span class="tag">GraphQL</span>
-          <span class="tag">Realm</span>
-          <span class="tag">AWS</span>
+          <span class="tag">Swift</span><span class="tag">RxSwift</span>
+          <span class="tag">CoreLocation</span><span class="tag">MapKit</span>
+          <span class="tag">GraphQL</span><span class="tag">Realm</span><span class="tag">AWS</span>
         </div>
       </div>
 
-      <!-- Project 2 -->
       <div class="project-card">
         <div class="project-header">
           <div class="project-title">Karasta</div>
-          <div class="project-role">Senior Mobile Developer (6-Person iOS Team)</div>
+          <div class="project-role">Senior Mobile Developer — iOS Team</div>
         </div>
         <div class="project-domain">Karaoke Social Network & Livestream Platform</div>
         <ul>
-          <li>Implemented real-time livestream background replacement, including image cropping and host background-switching workflows.</li>
-          <li>Rebuilt core screens and modules—including Livestream, Fullscreen Video Playback, Feed, Community, Search, Notifications, and Rankings.</li>
-          <li>Collaborated closely with designers and QA to migrate legacy user flows without introducing regressions.</li>
+          <li>Built livestream background replacement, image cropping, and host background-switching workflows.</li>
+          <li>Rebuilt Livestream, full-screen video, Feed, Community, Search, Notifications, and Rankings modules.</li>
+          <li>Worked with designers and QA to migrate legacy flows without regressions and improve playback, performance, and user experience.</li>
+          <li>Integrated Agora, BytePlus, Firebase, AWS, REST APIs, RxSwift, and CI/CD tooling across mobile platforms.</li>
         </ul>
+        <div class="project-gallery" aria-label="Karasta screenshots">
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2020.59.04.png" alt="Karasta livestream discovery" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2020.59.15.png" alt="Karasta music search" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2020.59.26.png" alt="Karasta user profile" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2020.59.36.png" alt="Karasta community screen" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2020.59.52.png" alt="Karasta community comments" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2021.00.01.png" alt="Karasta livestream setup" loading="lazy"></figure>
+          <figure class="project-shot"><img src="karasta/Screenshot%202026-06-15%20at%2021.00.11.png" alt="Karasta brand splash" loading="lazy"></figure>
+        </div>
         <div class="impact-box">
+          <strong>Key impact:</strong> Stabilized live audio/video and social features while modernizing core mobile experiences.
+        </div>
+        <div class="tags">
+          <span class="tag">iOS</span><span class="tag">RxSwift</span>
+          <span class="tag">Agora</span><span class="tag">BytePlus</span>
+          <span class="tag">Firebase</span><span class="tag">AWS</span><span class="tag">REST API</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-title">Hulo Matching</div>
+          <div class="project-role">Mobile Developer — iOS & Android</div>
+        </div>
+        <div class="project-domain">Realtime Dating Application</div>
+        <ul>
+          <li>Developed matching, preferences, distance-based discovery, premium features, messaging, voice, and video calling.</li>
+          <li>Implemented national ID verification, in-app purchases, social login revisions, coin consumption, blocking, and reporting.</li>
+          <li>Built Android modules and refined incomplete iOS UI and workflows for both platforms.</li>
+        </ul>
+        <div class="project-gallery" aria-label="Hulo Matching screenshots">
+          <figure class="project-shot"><img src="hulo/Screenshot%202026-06-15%20at%2021.03.41.png" alt="Hulo Matching welcome screen" loading="lazy"></figure>
+          <figure class="project-shot"><img src="hulo/Screenshot%202026-06-15%20at%2021.03.54.png" alt="Hulo Matching discovery" loading="lazy"></figure>
+          <figure class="project-shot"><img src="hulo/Screenshot%202026-06-15%20at%2021.04.07.png" alt="Hulo Matching messages" loading="lazy"></figure>
+          <figure class="project-shot"><img src="hulo/Screenshot%202026-06-15%20at%2021.04.19.png" alt="Hulo Matching profile editor" loading="lazy"></figure>
+          <figure class="project-shot"><img src="hulo/Screenshot%202026-06-15%20at%2021.04.30.png" alt="Hulo Matching coin and premium options" loading="lazy"></figure>
+        </div>
+        <div class="impact-box">
+          <strong>Key impact:</strong> Expanded a dating product across iOS and Android with secure verification, monetization, and realtime communication.
+        </div>
+        <div class="tags">
+          <span class="tag">Swift</span><span class="tag">Kotlin</span>
+          <span class="tag">Agora</span><span class="tag">Firebase</span>
+          <span class="tag">AWS AppSync</span><span class="tag">REST API</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="exp-item">
+        <div class="exp-title">Developer — Ekino</div>
+        <div class="exp-meta">April 2021 — Present · Ho Chi Minh City</div>
+        <p>Designed and maintained iOS and Flutter applications for social networking, employee operations, healthcare, e-commerce, and internal enterprise services.</p>
+        <ul>
+          <li><strong>Ekino Portal:</strong> Flutter employee portal for attendance, leave requests, work-from-home scheduling, tenure data, and playlists.</li>
+          <li><strong>DTX:</strong> Native iOS and Android healthcare features for appointments, prescriptions, condition tracking, and medication reminders.</li>
+          <li><strong>ACHIL & Merchant:</strong> Flutter e-commerce customer and tablet merchant apps for ordering, catalog management, checkout, delivery, and Bluetooth printing.</li>
+          <li><strong>Boost Juice:</strong> iOS ordering and payment flow with GraphQL, AWS, promotion handling, and third-party payment integration.</li>
+          <li><strong>Health Care Locator:</strong> iOS SDK for doctor and nurse search with configurable location and relevance parameters.</li>
+          <li><strong>GAP+:</strong> iOS updates for reward features, stability, UI changes, and migration alerts.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-title">Freelance Software Engineer</div>
+        <div class="exp-meta">May 2020 — April 2024</div>
+        <p>Delivered mobile and web projects independently or in small teams, covering the full development lifecycle from setup and implementation to deployment.</p>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-title">Developer — PaxCreation</div>
+        <div class="exp-meta">December 2020 — April 2021</div>
+        <p>Built iOS features for Japanese property search and local discovery apps using Swift, MapKit, and Firebase.</p>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-title">iOS Developer — Real Time Analytics</div>
+        <div class="exp-meta">October 2018 — April 2020</div>
+        <p>Maintained rtHome and supported the rtWork and rtSurvey mobile suite using Swift, Objective-C, Realm, notifications, GitLab, sprint planning, and release processes.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Additional Project Experience</h2>
+      <div class="project-list">
+        <article class="project-summary">
+          <h3>SOKSOK</h3>
+          <p>Vietnamese/Japanese social commerce app with feeds, posts, buying and selling, profiles, messaging, notifications, offline storage, and realtime updates.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">Realm</span><span class="tag">Socket.IO</span><span class="tag">Firebase</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>Invest Group</h3>
+          <p>Stock tracking and social discussion app with charts, news, transaction sharing, contacts, and Snapchat Bitmoji integration.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">AWS</span><span class="tag">Snapchat SDK</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>TEA Browser</h3>
+          <p>Safari-like mobile browser with tab management, history, URL sharing, Snapchat integration, and social chat features.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">Realm</span><span class="tag">Snapchat SDK</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>New Bites</h3>
+          <p>Category-based news reader with TikTok-style horizontal and vertical gestures built using Expo and React Native CLI.</p>
+          <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>Work Group</h3>
+          <p>Marketplace web application with post creation, editing, categories, image uploads, sold-item status, and item-owner contact.</p>
+          <div class="tags"><span class="tag">ReactJS</span><span class="tag">Material UI</span><span class="tag">Firebase</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>Goo House</h3>
+          <p>Japanese real-estate app for finding offices and homes for rent or sale, favorites, Twitter integration, and Firebase in-app messaging.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">MapKit</span><span class="tag">Firebase</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>River Reminder</h3>
+          <p>Japanese local-discovery app for restaurants and convenience stores with MapKit markers and promotion information.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">MapKit</span></div>
+        </article>
+
+        <article class="project-summary">
+          <h3>RTCPMS</h3>
+          <p>Enterprise suite including HR management, check-in/out, leave, team activities, survey forms, internal calling, notifications, and social features.</p>
+          <div class="tags"><span class="tag">Swift</span><span class="tag">Objective-C</span><span class="tag">Realm</span></div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>Le Tan Phat · Mobile Developer · <a href="mailto:phattanle2009@gmail.com">phattanle2009@gmail.com</a></p>
+      <p>Ho Chi Minh City, Vietnam · <a href="https://github.com/phattanle2009">github.com/phattanle2009</a></p>
+    </footer>
+  </div>
+</body>
+</html>
